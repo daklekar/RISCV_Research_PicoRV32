@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /Users/dhruvaaklekar/Documents/RISCV_Research_PicoRV32 status)"
+    ]
+  }
+}
